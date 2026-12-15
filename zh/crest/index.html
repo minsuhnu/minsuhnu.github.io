@@ -3,35 +3,35 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b1118">
+  <meta name="theme-color" content="#f8fafc">
   <meta name="description" content="当两条记录只共享少量观测时，低距离可能来自巧合。我们研究如何让近邻排序反映支撑相似性判断的证据量。">
   <meta property="og:type" content="website">
   <meta property="og:title" content="CREST：从不完整记忆中可靠检索 · 王永晨">
   <meta property="og:description" content="当两条记录只共享少量观测时，低距离可能来自巧合。我们研究如何让近邻排序反映支撑相似性判断的证据量。">
   <meta property="og:url" content="https://minsuhnu.github.io/zh/crest/">
-  <meta property="og:image" content="https://minsuhnu.github.io/assets/robotics.webp">
+  <meta property="og:image" content="https://minsuhnu.github.io/assets/alpine.webp">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://minsuhnu.github.io/zh/crest/">
   <link rel="alternate" hreflang="en" href="https://minsuhnu.github.io/crest/">
   <link rel="alternate" hreflang="zh-CN" href="https://minsuhnu.github.io/zh/crest/">
   <link rel="alternate" hreflang="x-default" href="https://minsuhnu.github.io/crest/">
-  <link rel="icon" href="../../assets/favicon.png" type="image/png">
-  <link rel="stylesheet" href="../../assets/site.css">
-  <script src="../../assets/site.js" defer></script>
+  <link rel="icon" href="../../assets/favicon.png?v=2" type="image/png">
+  <link rel="stylesheet" href="../../assets/site.css?v=2">
+  <script src="../../assets/site.js?v=2" defer></script>
   <title>CREST：从不完整记忆中可靠检索 · 王永晨</title>
 </head>
 <body id="top">
   <a class="skip" href="#main">跳转到正文</a>
   <header class="header">
     <div class="wrap header-inner">
-      <a class="brand" href="../../zh/index.html"><span class="mark" aria-hidden="true">YW</span>王永晨</a>
+      <a class="brand" href="../../zh/index.html"><span class="mark" aria-hidden="true">YW<i></i></span><span>王永晨</span></a>
       <nav class="nav" aria-label="主导航">
         <a href="../../zh/index.html#work">研究</a>
         <a href="../../zh/index.html#background">经历</a>
         <a href="../../zh/cv/index.html">简历</a>
         <a href="../../zh/index.html#contact">联系</a>
       </nav>
-      <div class="header-tools"><a class="lang" href="../../crest/index.html" hreflang="en" lang="en">English</a></div>
+      <div class="header-tools"><a class="icon-link" href="https://github.com/minsuhnu" aria-label="GitHub"><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M12 .7a11.5 11.5 0 0 0-3.63 22.41c.58.1.79-.25.79-.56v-2.14c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.72.08-.7.08-.7 1.16.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.56-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.12-3.05 0 0 .97-.31 3.16 1.18a10.94 10.94 0 0 1 5.76 0c2.19-1.49 3.15-1.18 3.15-1.18.64 1.59.24 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.42-2.69 5.4-5.25 5.68.41.36.78 1.06.78 2.14v3.15c0 .31.21.67.79.56A11.5 11.5 0 0 0 12 .7Z"/></svg></a><a class="lang" href="../../crest/index.html" hreflang="en" lang="en"><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>EN</a></div>
     </div>
   </header>
   <main class="wrap inner" id="main">
@@ -41,7 +41,7 @@
     <p class="lead">当两条记录只共享少量观测时，低距离可能来自巧合。我们研究如何让近邻排序反映支撑相似性判断的证据量。</p>
     <div class="button-row"><a class="button primary" href="https://github.com/minsuhnu/CREST/blob/main/paper/CREST.pdf">阅读手稿</a><a class="button" href="https://github.com/minsuhnu/CREST">项目仓库</a><a class="button" href="https://github.com/minsuhnu/CREST/blob/main/REPRODUCE.md">复现指南</a></div>
     <section class="inner-section">
-      <h2>方法与可交互示例</h2><p>CREST 在共享坐标的均方差上加上覆盖度修正项。设总维数为 d，共享坐标数为 s，在 1 ≤ s ≤ d 时，s 越小，修正项越大。全量观测时修正为零。</p>
+      <h2>方法与可交互示例</h2><p>CREST 在共享坐标上计算均方差异，再加上覆盖度修正项。设总维数为 d，共享坐标数为 s，在 1 ≤ s ≤ d 时，s 越小，修正项越大。全量观测时修正为零。</p>
       <p class="formula">R = Δ̂ + λ √((d − s) / (d × s))</p>
       <p class="note">下面固定 d = 8、λ = 1，只改变共享坐标数，观察修正项。数值用于解释公式。</p>
       <div class="demo">
@@ -55,10 +55,34 @@
       <figure class="feature-data"><figcaption>异质缺失实验 · 平均测试准确率</figcaption><ul class="result-bars"><li><span>部分距离基线</span><strong>61.56%</strong><span class="bar" aria-hidden="true"><span style="--value:61.56%"></span></span></li><li><span>CREST</span><strong>74.02%</strong><span class="bar" aria-hidden="true"><span style="--value:74.02%"></span></span></li><li><span>CREST + HGB</span><strong>78.04%</strong><span class="bar" aria-hidden="true"><span style="--value:78.04%"></span></span></li></ul><p>六个 UCI 数据集等权平均。每个数据集重复五次。</p></figure>
       <p class="note">按六个公开 UCI 数据集等权平均，异质缺失设置下 CREST 较部分距离基线提高 12.46 个百分点。单独使用 HGB 时为 74.67%，部分数据集和连续块缺失设置中 HGB 优于单独使用 CREST。论文中的选择界依赖坐标同质的完全随机缺失条件。</p>
     </section>
+    <section class="inner-section sweep">
+      <h2>更多记录会带来更好的近邻吗？</h2>
+      <p>在另一组实验中，我们从 512 条记录起步，每个单元格的缺失概率为 10%。随后逐批加入缺失概率为 80% 的记录。我们在 1,024 条记录时调参，在所有规模下使用相同配置。</p>
+      <div class="explore" hidden>
+        <label>数据集<select><option value="letter">Letter</option><option value="pendigits">Pendigits</option><option value="sensorless">Sensorless</option></select></label>
+        <div class="readout" aria-live="polite"></div>
+        <canvas aria-hidden="true"></canvas>
+        <label class="count">记录数 <output></output><input type="range" aria-label="记录数" min="0" max="6" value="6"></label>
+      </div>
+      <details open><summary>查看均值与标准差</summary><table id="letter">
+            <caption>Letter · 测试准确率（%）</caption>
+            <thead><tr><th scope="col">记录数</th><th scope="col">部分距离</th><th scope="col">CREST</th></tr></thead>
+            <tbody><tr><th scope="row">512</th><td>43.49 ± 1.27</td><td>50.40 ± 0.70</td></tr><tr><th scope="row">768</th><td>17.56 ± 0.95</td><td>50.53 ± 0.61</td></tr><tr><th scope="row">1,024</th><td>18.51 ± 1.10</td><td>50.38 ± 0.78</td></tr><tr><th scope="row">1,536</th><td>19.98 ± 1.27</td><td>50.49 ± 0.73</td></tr><tr><th scope="row">2,560</th><td>20.64 ± 1.87</td><td>50.67 ± 0.71</td></tr><tr><th scope="row">4,608</th><td>19.58 ± 1.37</td><td>50.89 ± 0.74</td></tr><tr><th scope="row">8,704</th><td>19.09 ± 1.51</td><td>51.18 ± 0.91</td></tr></tbody>
+          </table><table id="pendigits">
+            <caption>Pendigits · 测试准确率（%）</caption>
+            <thead><tr><th scope="col">记录数</th><th scope="col">部分距离</th><th scope="col">CREST</th></tr></thead>
+            <tbody><tr><th scope="row">512</th><td>72.36 ± 0.44</td><td>86.42 ± 0.71</td></tr><tr><th scope="row">768</th><td>38.18 ± 1.87</td><td>86.33 ± 0.57</td></tr><tr><th scope="row">1,024</th><td>39.07 ± 0.79</td><td>86.33 ± 0.64</td></tr><tr><th scope="row">1,536</th><td>41.51 ± 1.47</td><td>86.29 ± 0.50</td></tr><tr><th scope="row">2,560</th><td>45.47 ± 0.57</td><td>86.24 ± 0.41</td></tr><tr><th scope="row">4,608</th><td>46.56 ± 2.13</td><td>86.09 ± 0.27</td></tr><tr><th scope="row">6,638</th><td>47.22 ± 1.64</td><td>86.22 ± 0.32</td></tr></tbody>
+          </table><table id="sensorless">
+            <caption>Sensorless · 测试准确率（%）</caption>
+            <thead><tr><th scope="col">记录数</th><th scope="col">部分距离</th><th scope="col">CREST</th></tr></thead>
+            <tbody><tr><th scope="row">512</th><td>43.71 ± 1.44</td><td>48.27 ± 3.44</td></tr><tr><th scope="row">768</th><td>41.44 ± 2.04</td><td>50.91 ± 1.89</td></tr><tr><th scope="row">1,024</th><td>42.84 ± 1.54</td><td>52.33 ± 1.76</td></tr><tr><th scope="row">1,536</th><td>43.78 ± 0.80</td><td>57.02 ± 3.61</td></tr><tr><th scope="row">2,560</th><td>44.27 ± 0.71</td><td>61.47 ± 6.04</td></tr><tr><th scope="row">4,608</th><td>44.18 ± 1.07</td><td>65.71 ± 9.12</td></tr><tr><th scope="row">8,704</th><td>41.42 ± 1.23</td><td>70.62 ± 11.12</td></tr></tbody>
+          </table></details>
+      <p class="note">表内为固定数据划分下三次独立掩码实验的均值 ± 样本标准差。Sensorless 最后一项的波动尤其明显。 <a href="https://github.com/minsuhnu/CREST/blob/main/results/expansion_summary.json">原始结果</a></p>
+    </section>
     <section class="inner-section"><h2>我的贡献</h2><p>我主要负责研究问题梳理与文献调研、核心方法设计、实验设计与执行及结果分析。理论推导、代码实现和论文撰写由团队共同完成。</p></section>
   </main>
   <footer class="footer">
-    <div class="wrap footer-inner"><span>© 2026 王永晨</span><a href="#top">返回顶部</a></div>
+    <div class="wrap footer-inner"><span>© 2026 王永晨</span><span class="credit">AI 辅助生成概念配图</span><a href="#top">返回顶部</a></div>
   </footer>
 </body>
 </html>

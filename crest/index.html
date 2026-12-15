@@ -3,35 +3,35 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b1118">
+  <meta name="theme-color" content="#f8fafc">
   <meta name="description" content="When two rows share very few observations, a small distance can be a coincidence. We asked how nearest-neighbor rankings could reflect the amount of evidence behind a match.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="CREST for Reliable Retrieval from Incomplete Memories · Yongchen Wang">
   <meta property="og:description" content="When two rows share very few observations, a small distance can be a coincidence. We asked how nearest-neighbor rankings could reflect the amount of evidence behind a match.">
   <meta property="og:url" content="https://minsuhnu.github.io/crest/">
-  <meta property="og:image" content="https://minsuhnu.github.io/assets/robotics.webp">
+  <meta property="og:image" content="https://minsuhnu.github.io/assets/alpine.webp">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://minsuhnu.github.io/crest/">
   <link rel="alternate" hreflang="en" href="https://minsuhnu.github.io/crest/">
   <link rel="alternate" hreflang="zh-CN" href="https://minsuhnu.github.io/zh/crest/">
   <link rel="alternate" hreflang="x-default" href="https://minsuhnu.github.io/crest/">
-  <link rel="icon" href="../assets/favicon.png" type="image/png">
-  <link rel="stylesheet" href="../assets/site.css">
-  <script src="../assets/site.js" defer></script>
+  <link rel="icon" href="../assets/favicon.png?v=2" type="image/png">
+  <link rel="stylesheet" href="../assets/site.css?v=2">
+  <script src="../assets/site.js?v=2" defer></script>
   <title>CREST for Reliable Retrieval from Incomplete Memories · Yongchen Wang</title>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
   <header class="header">
     <div class="wrap header-inner">
-      <a class="brand" href="../index.html"><span class="mark" aria-hidden="true">YW</span>Yongchen Wang</a>
+      <a class="brand" href="../index.html"><span class="mark" aria-hidden="true">YW<i></i></span><span>Yongchen Wang</span></a>
       <nav class="nav" aria-label="Main navigation">
         <a href="../index.html#work">Research</a>
-        <a href="../index.html#background">Background</a>
+        <a href="../index.html#background">Experience</a>
         <a href="../cv/index.html">CV</a>
         <a href="../index.html#contact">Contact</a>
       </nav>
-      <div class="header-tools"><a class="lang" href="../zh/crest/index.html" hreflang="zh-CN" lang="zh-CN">简体中文</a></div>
+      <div class="header-tools"><a class="icon-link" href="https://github.com/minsuhnu" aria-label="GitHub"><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M12 .7a11.5 11.5 0 0 0-3.63 22.41c.58.1.79-.25.79-.56v-2.14c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.72.08-.7.08-.7 1.16.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.56-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.12-3.05 0 0 .97-.31 3.16 1.18a10.94 10.94 0 0 1 5.76 0c2.19-1.49 3.15-1.18 3.15-1.18.64 1.59.24 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.42-2.69 5.4-5.25 5.68.41.36.78 1.06.78 2.14v3.15c0 .31.21.67.79.56A11.5 11.5 0 0 0 12 .7Z"/></svg></a><a class="lang" href="../zh/crest/index.html" hreflang="zh-CN" lang="zh-CN"><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>中文</a></div>
     </div>
   </header>
   <main class="wrap inner" id="main">
@@ -55,10 +55,34 @@
       <figure class="feature-data"><figcaption>Mean test accuracy under heterogeneous missingness</figcaption><ul class="result-bars"><li><span>Partial distance</span><strong>61.56%</strong><span class="bar" aria-hidden="true"><span style="--value:61.56%"></span></span></li><li><span>CREST</span><strong>74.02%</strong><span class="bar" aria-hidden="true"><span style="--value:74.02%"></span></span></li><li><span>CREST + HGB</span><strong>78.04%</strong><span class="bar" aria-hidden="true"><span style="--value:78.04%"></span></span></li></ul><p>Six equally weighted UCI datasets, five repetitions per dataset.</p></figure>
       <p class="note">CREST improved mean accuracy by 12.46 percentage points over partial-distance retrieval in this setting. Standalone HGB averaged 74.67% and outperformed standalone CREST on some settings, including contiguous block missingness. The selection bound assumes coordinate-homogeneous missing-completely-at-random masks.</p>
     </section>
+    <section class="inner-section sweep">
+      <h2>Does a larger memory help?</h2>
+      <p>In a separate experiment, we started with 512 records at 10% missingness and added batches at 80% missingness. We tuned each method at 1,024 records and kept its settings fixed across the sweep.</p>
+      <div class="explore" hidden>
+        <label>Dataset<select><option value="letter">Letter</option><option value="pendigits">Pendigits</option><option value="sensorless">Sensorless</option></select></label>
+        <div class="readout" aria-live="polite"></div>
+        <canvas aria-hidden="true"></canvas>
+        <label class="count">Memory size <output></output><input type="range" aria-label="Memory size" min="0" max="6" value="6"></label>
+      </div>
+      <details open><summary>Means and standard deviations</summary><table id="letter">
+            <caption>Letter · Test accuracy (%)</caption>
+            <thead><tr><th scope="col">Rows</th><th scope="col">Partial distance</th><th scope="col">CREST</th></tr></thead>
+            <tbody><tr><th scope="row">512</th><td>43.49 ± 1.27</td><td>50.40 ± 0.70</td></tr><tr><th scope="row">768</th><td>17.56 ± 0.95</td><td>50.53 ± 0.61</td></tr><tr><th scope="row">1,024</th><td>18.51 ± 1.10</td><td>50.38 ± 0.78</td></tr><tr><th scope="row">1,536</th><td>19.98 ± 1.27</td><td>50.49 ± 0.73</td></tr><tr><th scope="row">2,560</th><td>20.64 ± 1.87</td><td>50.67 ± 0.71</td></tr><tr><th scope="row">4,608</th><td>19.58 ± 1.37</td><td>50.89 ± 0.74</td></tr><tr><th scope="row">8,704</th><td>19.09 ± 1.51</td><td>51.18 ± 0.91</td></tr></tbody>
+          </table><table id="pendigits">
+            <caption>Pendigits · Test accuracy (%)</caption>
+            <thead><tr><th scope="col">Rows</th><th scope="col">Partial distance</th><th scope="col">CREST</th></tr></thead>
+            <tbody><tr><th scope="row">512</th><td>72.36 ± 0.44</td><td>86.42 ± 0.71</td></tr><tr><th scope="row">768</th><td>38.18 ± 1.87</td><td>86.33 ± 0.57</td></tr><tr><th scope="row">1,024</th><td>39.07 ± 0.79</td><td>86.33 ± 0.64</td></tr><tr><th scope="row">1,536</th><td>41.51 ± 1.47</td><td>86.29 ± 0.50</td></tr><tr><th scope="row">2,560</th><td>45.47 ± 0.57</td><td>86.24 ± 0.41</td></tr><tr><th scope="row">4,608</th><td>46.56 ± 2.13</td><td>86.09 ± 0.27</td></tr><tr><th scope="row">6,638</th><td>47.22 ± 1.64</td><td>86.22 ± 0.32</td></tr></tbody>
+          </table><table id="sensorless">
+            <caption>Sensorless · Test accuracy (%)</caption>
+            <thead><tr><th scope="col">Rows</th><th scope="col">Partial distance</th><th scope="col">CREST</th></tr></thead>
+            <tbody><tr><th scope="row">512</th><td>43.71 ± 1.44</td><td>48.27 ± 3.44</td></tr><tr><th scope="row">768</th><td>41.44 ± 2.04</td><td>50.91 ± 1.89</td></tr><tr><th scope="row">1,024</th><td>42.84 ± 1.54</td><td>52.33 ± 1.76</td></tr><tr><th scope="row">1,536</th><td>43.78 ± 0.80</td><td>57.02 ± 3.61</td></tr><tr><th scope="row">2,560</th><td>44.27 ± 0.71</td><td>61.47 ± 6.04</td></tr><tr><th scope="row">4,608</th><td>44.18 ± 1.07</td><td>65.71 ± 9.12</td></tr><tr><th scope="row">8,704</th><td>41.42 ± 1.23</td><td>70.62 ± 11.12</td></tr></tbody>
+          </table></details>
+      <p class="note">Values show the mean ± sample standard deviation over three independent masks on a fixed split. Variability is especially high at the final Sensorless setting. <a href="https://github.com/minsuhnu/CREST/blob/main/results/expansion_summary.json">Source data</a></p>
+    </section>
     <section class="inner-section"><h2>My contribution</h2><p>I led problem formulation and literature review, core method design, experiment design and execution, and result analysis. The team jointly developed the theoretical analysis, implementation, and manuscript.</p></section>
   </main>
   <footer class="footer">
-    <div class="wrap footer-inner"><span>© 2026 Yongchen Wang</span><a href="#top">Back to top</a></div>
+    <div class="wrap footer-inner"><span>© 2026 Yongchen Wang</span><span class="credit">AI-generated concept imagery</span><a href="#top">Back to top</a></div>
   </footer>
 </body>
 </html>
