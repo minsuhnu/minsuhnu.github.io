@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1118">
+  <meta name="description" content="Yongchen Wang (Minsu), a Robotics Engineering undergraduate at Hunan University working on reliable retrieval and exploring robot learning and perception.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Yongchen Wang · Robotics &amp; Embodied AI">
+  <meta property="og:description" content="Yongchen Wang (Minsu), a Robotics Engineering undergraduate at Hunan University working on reliable retrieval and exploring robot learning and perception.">
+  <meta property="og:url" content="https://minsuhnu.github.io/">
+  <meta property="og:image" content="https://minsuhnu.github.io/assets/robotics.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://minsuhnu.github.io/">
+  <link rel="alternate" hreflang="en" href="https://minsuhnu.github.io/">
+  <link rel="alternate" hreflang="zh-CN" href="https://minsuhnu.github.io/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://minsuhnu.github.io/">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+  <title>Yongchen Wang · Robotics & Embodied AI</title>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html"><span class="mark" aria-hidden="true">YW</span>Yongchen Wang</a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html#work">Research</a>
+        <a href="index.html#background">Background</a>
+        <a href="cv/index.html">CV</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <div class="header-tools"><a class="lang" href="zh/index.html" hreflang="zh-CN" lang="zh-CN">简体中文</a></div>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <section class="hero" aria-labelledby="name">
+      <div>
+        <p class="kicker">Robotics Engineering undergraduate · Hunan University</p>
+        <h1 id="name"><span>Yongchen</span><span>Wang</span></h1>
+        <p class="chinese-name">王永晨 · Minsu</p>
+        <p class="hero-intro">I study robotics at Hunan University. I’m interested in <strong>how robots learn and act with incomplete observations</strong>, from reliable retrieval to manipulation policies and visual perception.</p>
+        <div class="button-row"><a class="button primary" href="#work">Explore my work</a><a class="button" href="cv/index.html">View CV</a></div>
+      </div>
+      <figure class="hero-visual">
+        <img src="assets/robotics.webp" width="1400" height="933" fetchpriority="high" alt="">
+        <figcaption class="figure-caption">Robot manipulation concept</figcaption>
+      </figure>
+    </section>
+    <div class="topics" role="group" aria-label="Research interests"><div class="topic"><h2>Robot learning</h2><p>Imitation learning and manipulation</p></div><div class="topic"><h2>Visual perception</h2><p>Scene understanding and temporal estimation</p></div><div class="topic"><h2>World models</h2><p>Action-conditioned prediction and planning</p></div></div>
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="section-heading"><h2 id="work-title">Research & projects</h2></div>
+      <article class="feature">
+        <div class="feature-copy">
+          <p class="meta">First author · Accepted at ICBAR 2026</p>
+          <h3>CREST<span>Reliable retrieval from incomplete memories</span></h3>
+          <p>Neighbors that share very few observed features can look close by chance. CREST adjusts partial distances for feature overlap, raising mean accuracy from 61.56% to 74.02% across six UCI datasets under heterogeneous missingness.</p>
+          <div class="button-row"><a class="button primary" href="crest/index.html">Project details</a><a class="button" href="https://github.com/minsuhnu/CREST/blob/main/paper/CREST.pdf">Manuscript</a><a class="button" href="https://github.com/minsuhnu/CREST">GitHub</a></div>
+        </div>
+        <figure class="feature-data"><figcaption>Mean test accuracy under heterogeneous missingness</figcaption><ul class="result-bars"><li><span>Partial distance</span><strong>61.56%</strong><span class="bar" aria-hidden="true"><span style="--value:61.56%"></span></span></li><li><span>CREST</span><strong>74.02%</strong><span class="bar" aria-hidden="true"><span style="--value:74.02%"></span></span></li><li><span>CREST + HGB</span><strong>78.04%</strong><span class="bar" aria-hidden="true"><span style="--value:78.04%"></span></span></li></ul><p>Six equally weighted UCI datasets, five repetitions per dataset.</p></figure>
+      </article>
+      <div class="project-list"><article class="project"><p class="meta">Robot manipulation · Reproduction project</p><h3>Diffusion Policy</h3><p>Trained and evaluated simulated manipulation policies with robomimic low-dimensional observations and absolute actions.</p><details><summary>Project notes</summary><p>The practice covered Lift, Square, Can, and Transport. For Lift PH, I documented training and independent evaluation across three random seeds to support verification.</p></details></article><article class="project"><p class="meta">Robot perception · Simulation project</p><h3>RoboMaster visual perception</h3><p>Worked with C++ and ROS 2 on pose estimation, association, and short-horizon motion prediction in the second-stage training program.</p><details><summary>Project notes</summary><p>Compared estimation errors for stationary, translating, and rotating targets to see how changes in motion affected temporal estimates.</p></details></article></div>
+    </section>
+    <section class="section background" id="background" aria-labelledby="background-title">
+      <div class="section-heading"><h2 id="background-title">Background</h2></div>
+      <div class="background-grid"><article class="background-entry"><h3>Hunan University</h3><p class=meta>Sep 2025–present · Changsha, China</p><p>B.Eng. student in Robotics Engineering, Shiwu Innovation Class.</p></article><article class="background-entry"><h3>TUMint FutureTech Summer School</h3><p class=meta>Aug 2026 · Munich, Germany</p><p>Studied robot perception, collaboration, haptics, and teleoperation. Co-designed a multisensor concept for mountain search and rescue and presented its testing and contingency plans in English.</p></article><article class="background-entry"><h3>Away from the lab</h3><p>I’m drawn to automotive design, K-pop, and digital illustration.</p></article></div>
+    </section>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Get in touch</h2>
+      <div><p>I’m happy to talk about robot learning, visual perception, and reproducible research. I’m exploring undergraduate research collaborations, lab internships, and visiting opportunities.</p>
+        <div class="button-row"><a class="button primary" href="mailto:wangyongchen_hnu@163.com">wangyongchen_hnu@163.com</a><a class="button" href="https://github.com/minsuhnu">GitHub</a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-inner"><span>© 2026 Yongchen Wang <span aria-hidden="true">·</span> Minsu</span><a href="#top">Back to top</a></div>
+  </footer>
+</body>
+</html>

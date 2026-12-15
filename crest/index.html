@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1118">
+  <meta name="description" content="When two rows share very few observations, a small distance can be a coincidence. We asked how nearest-neighbor rankings could reflect the amount of evidence behind a match.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CREST for Reliable Retrieval from Incomplete Memories · Yongchen Wang">
+  <meta property="og:description" content="When two rows share very few observations, a small distance can be a coincidence. We asked how nearest-neighbor rankings could reflect the amount of evidence behind a match.">
+  <meta property="og:url" content="https://minsuhnu.github.io/crest/">
+  <meta property="og:image" content="https://minsuhnu.github.io/assets/robotics.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://minsuhnu.github.io/crest/">
+  <link rel="alternate" hreflang="en" href="https://minsuhnu.github.io/crest/">
+  <link rel="alternate" hreflang="zh-CN" href="https://minsuhnu.github.io/zh/crest/">
+  <link rel="alternate" hreflang="x-default" href="https://minsuhnu.github.io/crest/">
+  <link rel="icon" href="../assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+  <title>CREST for Reliable Retrieval from Incomplete Memories · Yongchen Wang</title>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html"><span class="mark" aria-hidden="true">YW</span>Yongchen Wang</a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="../index.html#work">Research</a>
+        <a href="../index.html#background">Background</a>
+        <a href="../cv/index.html">CV</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+      <div class="header-tools"><a class="lang" href="../zh/crest/index.html" hreflang="zh-CN" lang="zh-CN">简体中文</a></div>
+    </div>
+  </header>
+  <main class="wrap inner" id="main">
+    <a class="breadcrumb" href="../index.html#work">Back to research</a>
+    <p class="kicker">First author · Accepted at ICBAR 2026</p>
+    <h1>CREST for Reliable Retrieval from Incomplete Memories</h1>
+    <p class="lead">When two rows share very few observations, a small distance can be a coincidence. We asked how nearest-neighbor rankings could reflect the amount of evidence behind a match.</p>
+    <div class="button-row"><a class="button primary" href="https://github.com/minsuhnu/CREST/blob/main/paper/CREST.pdf">Read the manuscript</a><a class="button" href="https://github.com/minsuhnu/CREST">Repository</a><a class="button" href="https://github.com/minsuhnu/CREST/blob/main/REPRODUCE.md">Reproduction guide</a></div>
+    <section class="inner-section">
+      <h2>Method and interactive example</h2><p>CREST adds a coverage correction to the mean squared discrepancy over shared coordinates. With d total coordinates and s shared coordinates, for 1 ≤ s ≤ d, the correction grows as overlap falls and reaches zero at full overlap.</p>
+      <p class="formula">R = Δ̂ + λ √((d − s) / (d × s))</p>
+      <p class="note">This illustration fixes d = 8 and λ = 1. Change the number of shared coordinates to see the correction.</p>
+      <div class="demo">
+        <label for="overlap">Shared coordinates <span data-shared>2</span> / 8</label>
+        <input type="range" id="overlap" min="1" max="8" value="2" data-overlap>
+        <p>Correction <output for="overlap" data-adjustment>0.612</output></p>
+      </div>
+    </section>
+    <section class="inner-section">
+      <h2>Results and scope</h2>
+      <figure class="feature-data"><figcaption>Mean test accuracy under heterogeneous missingness</figcaption><ul class="result-bars"><li><span>Partial distance</span><strong>61.56%</strong><span class="bar" aria-hidden="true"><span style="--value:61.56%"></span></span></li><li><span>CREST</span><strong>74.02%</strong><span class="bar" aria-hidden="true"><span style="--value:74.02%"></span></span></li><li><span>CREST + HGB</span><strong>78.04%</strong><span class="bar" aria-hidden="true"><span style="--value:78.04%"></span></span></li></ul><p>Six equally weighted UCI datasets, five repetitions per dataset.</p></figure>
+      <p class="note">CREST improved mean accuracy by 12.46 percentage points over partial-distance retrieval in this setting. Standalone HGB averaged 74.67% and outperformed standalone CREST on some settings, including contiguous block missingness. The selection bound assumes coordinate-homogeneous missing-completely-at-random masks.</p>
+    </section>
+    <section class="inner-section"><h2>My contribution</h2><p>I led problem formulation and literature review, core method design, experiment design and execution, and result analysis. The team jointly developed the theoretical analysis, implementation, and manuscript.</p></section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-inner"><span>© 2026 Yongchen Wang <span aria-hidden="true">·</span> Minsu</span><a href="#top">Back to top</a></div>
+  </footer>
+</body>
+</html>

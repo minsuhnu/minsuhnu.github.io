@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1118">
+  <meta name="description" content="湖南大学机器人工程本科生王永晨的个人主页。关注机器人学习、视觉感知与世界模型，展示 CREST 研究和机器人项目。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="王永晨 · 机器人与具身智能">
+  <meta property="og:description" content="湖南大学机器人工程本科生王永晨的个人主页。关注机器人学习、视觉感知与世界模型，展示 CREST 研究和机器人项目。">
+  <meta property="og:url" content="https://minsuhnu.github.io/zh/">
+  <meta property="og:image" content="https://minsuhnu.github.io/assets/robotics.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://minsuhnu.github.io/zh/">
+  <link rel="alternate" hreflang="en" href="https://minsuhnu.github.io/">
+  <link rel="alternate" hreflang="zh-CN" href="https://minsuhnu.github.io/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://minsuhnu.github.io/">
+  <link rel="icon" href="../assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+  <title>王永晨 · 机器人与具身智能</title>
+</head>
+<body id="top">
+  <a class="skip" href="#main">跳转到正文</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../zh/index.html"><span class="mark" aria-hidden="true">YW</span>王永晨</a>
+      <nav class="nav" aria-label="主导航">
+        <a href="../zh/index.html#work">研究</a>
+        <a href="../zh/index.html#background">经历</a>
+        <a href="../zh/cv/index.html">简历</a>
+        <a href="../zh/index.html#contact">联系</a>
+      </nav>
+      <div class="header-tools"><a class="lang" href="../index.html" hreflang="en" lang="en">English</a></div>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <section class="hero" aria-labelledby="name">
+      <div>
+        <p class="kicker">机器人工程本科生 · 湖南大学</p>
+        <h1 id="name">王永晨</h1>
+        <p class="chinese-name">Yongchen Wang · Minsu</p>
+        <p class="hero-intro">我在湖南大学学习机器人工程，关注<strong>机器人如何从不完整的观测中学习，并据此行动</strong>。我的实践从可靠检索延伸到机器人操作策略和视觉感知。</p>
+        <div class="button-row"><a class="button primary" href="#work">查看研究</a><a class="button" href="cv/index.html">在线简历</a></div>
+      </div>
+      <figure class="hero-visual">
+        <img src="../assets/robotics.webp" width="1400" height="933" fetchpriority="high" alt="">
+        <figcaption class="figure-caption">机器人操作概念图</figcaption>
+      </figure>
+    </section>
+    <div class="topics" role="group" aria-label="研究兴趣"><div class="topic"><h2>机器人学习</h2><p>模仿学习与机器人操作</p></div><div class="topic"><h2>视觉感知</h2><p>场景理解与时序估计</p></div><div class="topic"><h2>世界模型</h2><p>动作条件预测与规划</p></div></div>
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="section-heading"><h2 id="work-title">研究与项目</h2></div>
+      <article class="feature">
+        <div class="feature-copy">
+          <p class="meta">第一作者 · ICBAR 2026 已录用</p>
+          <h3>CREST<span>从不完整记忆中可靠检索</span></h3>
+          <p>共享观测太少时，最接近的样本可能只是碰巧相似。CREST 根据共享特征覆盖度修正部分距离，在六个 UCI 数据集的异质缺失设置下，将平均准确率从 61.56% 提升至 74.02%。</p>
+          <div class="button-row"><a class="button primary" href="crest/index.html">项目详情</a><a class="button" href="https://github.com/minsuhnu/CREST/blob/main/paper/CREST.pdf">论文手稿</a><a class="button" href="https://github.com/minsuhnu/CREST">GitHub</a></div>
+        </div>
+        <figure class="feature-data"><figcaption>异质缺失实验 · 平均测试准确率</figcaption><ul class="result-bars"><li><span>部分距离基线</span><strong>61.56%</strong><span class="bar" aria-hidden="true"><span style="--value:61.56%"></span></span></li><li><span>CREST</span><strong>74.02%</strong><span class="bar" aria-hidden="true"><span style="--value:74.02%"></span></span></li><li><span>CREST + HGB</span><strong>78.04%</strong><span class="bar" aria-hidden="true"><span style="--value:78.04%"></span></span></li></ul><p>六个 UCI 数据集等权平均。每个数据集重复五次。</p></figure>
+      </article>
+      <div class="project-list"><article class="project"><p class="meta">机器人操作 · 基础复现</p><h3>Diffusion Policy</h3><p>使用 robomimic 低维观测和绝对动作配置，训练并评估仿真操作策略。</p><details><summary>展开项目</summary><p>Lift、Square、Can 和 Transport 任务覆盖了不同类型的操作。以 Lift PH 为例，我按三组随机种子记录训练和独立评估结果，以便核查实验设置。</p></details></article><article class="project"><p class="meta">机器人视觉 · 仿真实践</p><h3>RoboMaster 视觉感知</h3><p>第二阶段培训中，使用 C++ 和 ROS 2 进行位姿估计、目标关联与短时运动预测。</p><details><summary>展开项目</summary><p>在静止、平移和旋转目标上比较估计误差，观察目标运动变化对时序估计的影响。</p></details></article></div>
+    </section>
+    <section class="section background" id="background" aria-labelledby="background-title">
+      <div class="section-heading"><h2 id="background-title">教育与经历</h2></div>
+      <div class="background-grid"><article class="background-entry"><h3>湖南大学</h3><p class=meta>2025 年 9 月至今 · 中国长沙</p><p>机器人工程本科，时务领军创新班。</p></article><article class="background-entry"><h3>TUMint FutureTech 暑期学校</h3><p class=meta>2026 年 8 月 · 德国慕尼黑</p><p>学习机器人感知与协作、触觉交互和遥操作。参与多传感器山地搜救机器人方案设计，负责测试与应急策略部分的英文汇报。</p></article><article class="background-entry"><h3>兴趣</h3><p>研究之外，我也喜欢汽车设计、K-pop 和数字插画。</p></article></div>
+    </section>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">联系我</h2>
+      <div><p>欢迎交流机器人学习、视觉感知与研究复现。我也在探索本科生科研合作、实验室实习与访学机会。</p>
+        <div class="button-row"><a class="button primary" href="mailto:wangyongchen_hnu@163.com">wangyongchen_hnu@163.com</a><a class="button" href="https://github.com/minsuhnu">GitHub</a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-inner"><span>© 2026 王永晨 <span aria-hidden="true">·</span> Minsu</span><a href="#top">返回顶部</a></div>
+  </footer>
+</body>
+</html>

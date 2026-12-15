@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1118">
+  <meta name="description" content="当两条记录只共享少量观测时，低距离可能来自巧合。我们研究如何让近邻排序反映支撑相似性判断的证据量。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CREST：从不完整记忆中可靠检索 · 王永晨">
+  <meta property="og:description" content="当两条记录只共享少量观测时，低距离可能来自巧合。我们研究如何让近邻排序反映支撑相似性判断的证据量。">
+  <meta property="og:url" content="https://minsuhnu.github.io/zh/crest/">
+  <meta property="og:image" content="https://minsuhnu.github.io/assets/robotics.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://minsuhnu.github.io/zh/crest/">
+  <link rel="alternate" hreflang="en" href="https://minsuhnu.github.io/crest/">
+  <link rel="alternate" hreflang="zh-CN" href="https://minsuhnu.github.io/zh/crest/">
+  <link rel="alternate" hreflang="x-default" href="https://minsuhnu.github.io/crest/">
+  <link rel="icon" href="../../assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <script src="../../assets/site.js" defer></script>
+  <title>CREST：从不完整记忆中可靠检索 · 王永晨</title>
+</head>
+<body id="top">
+  <a class="skip" href="#main">跳转到正文</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../../zh/index.html"><span class="mark" aria-hidden="true">YW</span>王永晨</a>
+      <nav class="nav" aria-label="主导航">
+        <a href="../../zh/index.html#work">研究</a>
+        <a href="../../zh/index.html#background">经历</a>
+        <a href="../../zh/cv/index.html">简历</a>
+        <a href="../../zh/index.html#contact">联系</a>
+      </nav>
+      <div class="header-tools"><a class="lang" href="../../crest/index.html" hreflang="en" lang="en">English</a></div>
+    </div>
+  </header>
+  <main class="wrap inner" id="main">
+    <a class="breadcrumb" href="../index.html#work">返回研究与项目</a>
+    <p class="kicker">第一作者 · ICBAR 2026 已录用</p>
+    <h1>CREST：从不完整记忆中可靠检索</h1>
+    <p class="lead">当两条记录只共享少量观测时，低距离可能来自巧合。我们研究如何让近邻排序反映支撑相似性判断的证据量。</p>
+    <div class="button-row"><a class="button primary" href="https://github.com/minsuhnu/CREST/blob/main/paper/CREST.pdf">阅读手稿</a><a class="button" href="https://github.com/minsuhnu/CREST">项目仓库</a><a class="button" href="https://github.com/minsuhnu/CREST/blob/main/REPRODUCE.md">复现指南</a></div>
+    <section class="inner-section">
+      <h2>方法与可交互示例</h2><p>CREST 在共享坐标的均方差上加上覆盖度修正项。设总维数为 d，共享坐标数为 s，在 1 ≤ s ≤ d 时，s 越小，修正项越大。全量观测时修正为零。</p>
+      <p class="formula">R = Δ̂ + λ √((d − s) / (d × s))</p>
+      <p class="note">下面固定 d = 8、λ = 1，只改变共享坐标数，观察修正项。数值用于解释公式。</p>
+      <div class="demo">
+        <label for="overlap">共享坐标数 <span data-shared>2</span> / 8</label>
+        <input type="range" id="overlap" min="1" max="8" value="2" data-overlap>
+        <p>修正项 <output for="overlap" data-adjustment>0.612</output></p>
+      </div>
+    </section>
+    <section class="inner-section">
+      <h2>结果与适用范围</h2>
+      <figure class="feature-data"><figcaption>异质缺失实验 · 平均测试准确率</figcaption><ul class="result-bars"><li><span>部分距离基线</span><strong>61.56%</strong><span class="bar" aria-hidden="true"><span style="--value:61.56%"></span></span></li><li><span>CREST</span><strong>74.02%</strong><span class="bar" aria-hidden="true"><span style="--value:74.02%"></span></span></li><li><span>CREST + HGB</span><strong>78.04%</strong><span class="bar" aria-hidden="true"><span style="--value:78.04%"></span></span></li></ul><p>六个 UCI 数据集等权平均。每个数据集重复五次。</p></figure>
+      <p class="note">按六个公开 UCI 数据集等权平均，异质缺失设置下 CREST 较部分距离基线提高 12.46 个百分点。单独使用 HGB 时为 74.67%，部分数据集和连续块缺失设置中 HGB 优于单独使用 CREST。论文中的选择界依赖坐标同质的完全随机缺失条件。</p>
+    </section>
+    <section class="inner-section"><h2>我的贡献</h2><p>我主要负责研究问题梳理与文献调研、核心方法设计、实验设计与执行及结果分析。理论推导、代码实现和论文撰写由团队共同完成。</p></section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-inner"><span>© 2026 王永晨 <span aria-hidden="true">·</span> Minsu</span><a href="#top">返回顶部</a></div>
+  </footer>
+</body>
+</html>
