@@ -88,7 +88,7 @@ svg { flex-shrink: 0 }
 @keyframes focus { 0%,70%,100% { transform: translate(-50%,-50%) scale(1); opacity: .8 } 80% { transform: translate(-50%,-50%) scale(1.12); opacity: .5 } 88% { transform: translate(-50%,-50%) scale(.94); opacity: 1 } }
 .work,.background { padding-block: clamp(56px,6.1vw,105px) }
 .work h2 { margin-bottom: clamp(28px,3.8vw,52px) }
-.feature,.project-list,.background,.entry-row { display: grid; gap: clamp(30px,4vw,70px) }
+.feature,.background,.entry-row { display: grid; gap: clamp(30px,4vw,70px) }
 .feature { grid-template-columns: 1fr 1fr; align-items: center }
 .crop { display: block; border-radius: 22px; overflow: hidden; background: #dbe8f3 }
 .crop img { object-fit: cover; height: 100%; transition: transform .75s cubic-bezier(.17,.8,.27,1) }
@@ -100,11 +100,11 @@ a.crop:hover img { transform: scale(1.045) }
 .feature .button { min-height: 43px; padding: 9px 17px }
 .feature .button-row { gap: 9px; margin-top: 23px }
 .meta { color: var(--blue) }
-.feature-copy > p:not(.meta),.project p:not(.meta),.side p,.entry-row p,.contact p,.inner p:not(.kicker,.meta,.formula) { color: var(--secondary); line-height: 1.73; text-wrap: pretty }
-.project-list { grid-template-columns: repeat(2, minmax(0,1fr)); margin-top: 64px }
-.project .crop { aspect-ratio: 1.96; margin-bottom: 21px }
-.project .meta { margin-bottom: 10px }
-.project h3 { margin-bottom: 13px }
+.feature-copy > p:not(.meta),.side p,.entry-row p,.contact p,.inner p:not(.kicker,.meta,.formula) { color: var(--secondary); line-height: 1.73; text-wrap: pretty }
+.feature + .feature { margin-top: 64px }
+@media (min-width: 761px) {
+  .feature + .feature .crop { order: 2 }
+}
 details { margin-top: 14px }
 summary,.plain { color: var(--blue); cursor: pointer; font-size: .96rem; font-weight: 750; width: fit-content }
 summary { list-style: none; display: flex; gap: 10px; align-items: center; padding: 4px 0 }
@@ -198,11 +198,11 @@ html[lang=zh-CN] .header-inner { font-weight: 600 }
   @keyframes mobile-drift { to { transform: scale(1.062) } }
   .scene::after { background: linear-gradient(180deg,#e4f3ff 0%,#e4f3ff8c 10%, transparent 28%) }
   .scene-controls { bottom: 17px }
-  .feature,.project-list,.background { grid-template-columns: 1fr; gap: 26px }
+  .feature,.background { grid-template-columns: 1fr; gap: 26px }
   .feature .crop { min-height: 0; height: auto; aspect-ratio: 1.62 }
   .feature-copy { padding: 0 }
   .feature .button { padding-inline: 12px }
-  .project-list { margin-top: 42px; gap: 42px }
+  .feature + .feature { margin-top: 42px }
   .crop { border-radius: 16px }
   .side { position: static }
   .side p { max-width: 520px }
